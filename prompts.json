@@ -1,0 +1,118 @@
+{
+  "prompts": [
+    {
+      "id": "flux_abstract_1",
+      "model": "flux",
+      "prompt": "abstract geometric patterns, vibrant colors, modern art style, minimalist composition",
+      "negative_prompt": "photorealistic, mundane, boring, complex details, cluttered",
+      "resolution": "1024x1024",
+      "steps": 25,
+      "cfg": 3.5,
+      "sampler": "dpmpp_2m",
+      "scheduler": "karras",
+      "description": "Modern abstract art with geometric patterns"
+    },
+    {
+      "id": "flux_cyberpunk_1",
+      "model": "flux",
+      "prompt": "cyberpunk city street at night, neon signs reflecting in rain puddles, atmospheric, detailed architecture",
+      "negative_prompt": "daytime, rural, natural, blurry, low quality",
+      "resolution": "1024x1024",
+      "steps": 25,
+      "cfg": 3.5,
+      "sampler": "dpmpp_2m",
+      "scheduler": "karras",
+      "description": "Atmospheric cyberpunk street scene"
+    },
+    {
+      "id": "qwen_portrait_1",
+      "model": "qwen",
+      "prompt": "portrait of a young woman with blue eyes, flowing hair, soft studio lighting, detailed face, professional photography",
+      "negative_prompt": "blurry, low quality, distorted, deformed, ugly, bad anatomy",
+      "resolution": "1024x1024",
+      "steps": 30,
+      "cfg": 8.0,
+      "sampler": "euler",
+      "scheduler": "normal",
+      "description": "Professional portrait photography"
+    },
+    {
+      "id": "qwen_fantasy_1",
+      "model": "qwen",
+      "prompt": "fantasy landscape with a castle on a hill, magical atmosphere, detailed environment, concept art",
+      "negative_prompt": "photorealistic, modern, contemporary, urban",
+      "resolution": "1024x1024",
+      "steps": 30,
+      "cfg": 8.0,
+      "sampler": "euler",
+      "scheduler": "normal",
+      "description": "Magical fantasy landscape"
+    },
+    {
+      "id": "lumina_nature_1",
+      "model": "lumina",
+      "prompt": "a magnificent aurora borealis over a snowy mountain landscape at night, hyperrealistic, 8K",
+      "negative_prompt": "blurry, low quality, distorted, daytime, sunny",
+      "resolution": "1024x1024",
+      "steps": 25,
+      "cfg": 7.5,
+      "sampler": "euler",
+      "scheduler": "normal",
+      "description": "Hyperrealistic aurora borealis scene"
+    },
+    {
+      "id": "lumina_space_1",
+      "model": "lumina",
+      "prompt": "a futuristic space station orbiting Earth with solar panels and docking bays, detailed sci-fi concept art",
+      "negative_prompt": "blurry, low quality, distorted, unrealistic, cartoony",
+      "resolution": "1024x1024",
+      "steps": 25,
+      "cfg": 7.5,
+      "sampler": "euler",
+      "scheduler": "normal",
+      "description": "Detailed sci-fi space station"
+    },
+    {
+      "id": "juggernaut_portrait_1",
+      "model": "juggernaut",
+      "prompt": "photorealistic portrait of a man with green eyes, short brown hair, stubble, professional studio lighting, detailed face",
+      "negative_prompt": "blurry, low quality, distorted, ugly, bad anatomy, extra limbs, deformed",
+      "resolution": "1024x1024",
+      "steps": 30,
+      "cfg": 7.0,
+      "sampler": "dpmpp_2m",
+      "scheduler": "karras",
+      "description": "Professional male portrait"
+    },
+    {
+      "id": "juggernaut_cyberpunk_1",
+      "model": "juggernaut",
+      "prompt": "futuristic cyberpunk cityscape at night, neon lights, flying vehicles, detailed architecture, cinematic lighting",
+      "negative_prompt": "blurry, low quality, distorted, ugly, bad anatomy, extra limbs, daytime, rural",
+      "resolution": "1024x1024",
+      "steps": 30,
+      "cfg": 7.0,
+      "sampler": "dpmpp_2m",
+      "scheduler": "karras",
+      "description": "Cinematic cyberpunk cityscape"
+    }
+  ],
+  "models": {
+    "flux": {
+      "json_file": "flux.json",
+      "description": "Flux model for abstract and futuristic imagery"
+    },
+    "qwen": {
+      "json_file": "qwen.json",
+      "description": "Qwen model for portraits and fantasy scenes"
+    },
+    "lumina": {
+      "json_file": "lumina.json",
+      "description": "Lumina model for hyperrealistic scenes"
+    },
+    "juggernaut": {
+      "json_file": "juggernaut.json",
+      "description": "Juggernaut XL model for fast photorealistic generation"
+    }
+  }
+}
